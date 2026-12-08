@@ -1,0 +1,60 @@
+{
+  "name": "dsh-session-migrate",
+  "version": "1.0.0",
+  "description": "跨工作区迁移 DeepSeek Harness 会话：重写会话 header 的 cwd、搬迁会话目录、同步工作区成员关系，并清理未登记的孤儿会话。",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "author": "ELMJ <djp175@126.com>",
+  "keywords": [
+    "dsh",
+    "dsh-plugins",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "session",
+    "migrate",
+    "workspace",
+    "session-migration"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erlingmijiang/dsh-session-migrate.git"
+  },
+  "homepage": "https://github.com/erlingmijiang/dsh-session-migrate#readme",
+  "bugs": {
+    "url": "https://github.com/erlingmijiang/dsh-session-migrate/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "immediately": true
+    }
+  }
+}

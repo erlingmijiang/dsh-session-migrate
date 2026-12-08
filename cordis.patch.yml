@@ -1,0 +1,6 @@
+# dsh-session-migrate —— bundle 补丁。
+# 宿主半区（迁移/扫描/HTTP 数据面）由这一行挂载；
+# 浏览器半区（会话行菜单 + 对话框）由 package.json 的 dsh.client 声明加载。
+- insert:
+    - id: dsh-session-migrate
+      name: 'dsh-session-migrate'

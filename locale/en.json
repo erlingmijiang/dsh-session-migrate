@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session migration",
+    "description": "Move a session to another workspace: rewrites the session cwd, relocates its log, and syncs workspace membership; also scans and repairs unaccounted sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}
